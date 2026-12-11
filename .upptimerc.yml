@@ -14,8 +14,6 @@ sites:
     url: https://papelemaisumpouco.com.br
   - name: AbrigoNaWeb
     url: https://abrigonaweb.com.br
-  - name: Prospecção CNPJ
-    url: https://cnpj-beige.vercel.app
 
 status-website:
   baseUrl: /status
