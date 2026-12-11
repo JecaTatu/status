@@ -1,31 +1,27 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Vigia de fora de casa dos produtos (Upptime: https://upptime.js.org).
+# Roda no GitHub a cada 5 minutos, mesmo com o servidor de casa fora do ar.
+# Quando um site cai, abre uma issue atribuída a JecaTatu (o app do GitHub avisa no celular) e fecha quando volta.
+owner: JecaTatu
+repo: status
+
+assignees:
+  - JecaTatu
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: Pé na Areia
+    url: https://penaareia.app.br
+  - name: Papel e Mais um Pouco
+    url: https://papelemaisumpouco.com.br
+  - name: AbrigoNaWeb
+    url: https://abrigonaweb.com.br
+  - name: Prospecção CNPJ
+    url: https://cnpj-beige.vercel.app
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  baseUrl: /status
+  name: Status dos produtos
+  introTitle: "Status dos produtos"
+  introMessage: "Situação dos sites, conferida a cada 5 minutos de fora de casa."
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
